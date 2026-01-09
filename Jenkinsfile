@@ -10,7 +10,7 @@ pipeline {
 
     stage("Checkout") {
       steps {
-        git branch: "main", url: "https://github.com/yourname/devops-cicd-microservices.git"
+        git branch: "main", url: "https://github.com/rahuljamane/devops-cicd-microservices.git"
       }
     }
 
